@@ -1,0 +1,236 @@
+{
+  "main": {
+    "id": "be158622f7b9545d",
+    "type": "split",
+    "children": [
+      {
+        "id": "730bd5d083c173c1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9912f84b9e3f7c78",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Proyectos/Proyectos de carbono/Climate Action Reserve.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Climate Action Reserve"
+            }
+          },
+          {
+            "id": "432430eaedef36b8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Clippings/Acción Climatica.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Acción Climatica"
+            }
+          },
+          {
+            "id": "241285eae76a04e1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "librerías de python.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "librerías de python"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "71a8f25e2654c610",
+    "type": "split",
+    "children": [
+      {
+        "id": "cb71eb243dd09ba7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "661899a1bbf1feba",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "34d29d593a3a0b7a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "b991d80e72d7fdf2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d72d481f7f7c4eed",
+    "type": "split",
+    "children": [
+      {
+        "id": "fde829f97242f7a6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "58f4688d431f4147",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "librerías de python.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de librerías de python"
+            }
+          },
+          {
+            "id": "6904ae2a1cbcb6b7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Conocimiento/Programación/Python.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Python"
+            }
+          },
+          {
+            "id": "d39a432429a47f3a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "e23b2b4ce61596ae",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "310fd9f05f0f02d1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Conocimiento/Programación/Python.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Python"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "241285eae76a04e1",
+  "lastOpenFiles": [
+    "Conocimiento/Programación/Python.md",
+    "librerías de python.md",
+    "Proyectos/Proyectos de carbono/Mercado de carbono.md",
+    "Python.md",
+    "Sin nombre",
+    "Proyectos/Proyectos de carbono/Glosario de mercados de carbono.md",
+    "Proyectos/Proyectos de carbono/Adjuntos/~$Glosario-ESP-ENG_Mercados-de-carbono.xlsx",
+    "Proyectos/Proyectos de carbono/Adjuntos/Glosario-ESP-ENG_Mercados-de-carbono.xlsx",
+    "Proyectos/Proyectos de carbono/Adjuntos",
+    "Clippings/Acción Climatica.md",
+    "Clippings/EXPORTACIONESDEL CAFÉ MEXICANOA LOS MERCADOSESTADOUNIDENSEY ALEMÁN.md",
+    "Clippings",
+    "Proyectos/Proyectos de carbono/Climate Action Reserve.md",
+    "Conocimiento/Programación",
+    "Bienvenido.md",
+    "Proyectos/Proyectos de carbono",
+    "Conocimiento",
+    "Proyectos",
+    "Inbox"
+  ]
+}

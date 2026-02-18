@@ -1,0 +1,1 @@
+![[Glosario-ESP-ENG_Mercados-de-carbono.xlsx]]
